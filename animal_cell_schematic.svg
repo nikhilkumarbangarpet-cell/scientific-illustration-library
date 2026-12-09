@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" role="img" aria-labelledby="title desc">
+  <title id="title">Simplified animal cell schematic</title>
+  <desc id="desc">Editable schematic showing a plasma membrane, cytoplasm, nucleus, nucleolus, rough and smooth endoplasmic reticulum, Golgi apparatus, mitochondria, lysosome, and ribosomes.</desc>
+  <defs>
+    <style>
+      .label{font: 20px Arial, sans-serif; fill:#263746}
+      .small{font: 16px Arial, sans-serif; fill:#526575}
+      .leader{stroke:#526575;stroke-width:2;fill:none}
+      .org{stroke:#526575;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1100" height="760" fill="#ffffff"/>
+  <text x="48" y="55" font-family="Arial" font-size="30" font-weight="700" fill="#263746">Animal cell — schematic overview</text>
+  <text x="48" y="84" class="small">Simplified educational diagram · Not to scale</text>
+
+  <!-- Cell boundary and cytoplasm -->
+  <ellipse cx="520" cy="405" rx="390" ry="265" fill="#F7E9D9" stroke="#526575" stroke-width="12"/>
+  <ellipse cx="520" cy="405" rx="382" ry="257" fill="none" stroke="#D99B72" stroke-width="3"/>
+
+  <!-- Nucleus and nucleolus -->
+  <ellipse cx="470" cy="390" rx="125" ry="105" fill="#D9D5F0" stroke="#6E679A" stroke-width="4"/>
+  <ellipse cx="495" cy="405" rx="38" ry="34" fill="#8F83B8" stroke="#625987" stroke-width="2"/>
+  <path d="M380 350 C410 320 445 330 462 350 M370 420 C410 445 440 438 460 420" fill="none" stroke="#A49ACB" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Rough ER -->
+  <g fill="none" stroke="#4E91A7" stroke-width="8" stroke-linecap="round">
+    <path d="M330 270 C380 235 440 245 485 270"/>
+    <path d="M310 292 C365 260 430 270 475 292"/>
+    <path d="M305 315 C360 285 420 295 460 315"/>
+    <path d="M330 510 C375 540 425 535 465 510"/>
+  </g>
+  <g fill="#365F78">
+    <circle cx="350" cy="265" r="5"/><circle cx="390" cy="253" r="5"/><circle cx="430" cy="257" r="5"/>
+    <circle cx="335" cy="290" r="5"/><circle cx="380" cy="280" r="5"/><circle cx="425" cy="282" r="5"/>
+    <circle cx="340" cy="510" r="5"/><circle cx="390" cy="527" r="5"/><circle cx="430" cy="523" r="5"/>
+  </g>
+
+  <!-- Smooth ER -->
+  <g fill="none" stroke="#73AFA5" stroke-width="7" stroke-linecap="round">
+    <path d="M610 285 C660 250 700 270 720 300 C740 330 700 350 665 340"/>
+    <path d="M620 310 C665 280 700 300 705 320"/>
+    <path d="M600 485 C650 450 705 465 725 495 C740 520 705 535 675 520"/>
+  </g>
+
+  <!-- Golgi -->
+  <g fill="none" stroke="#D28A54" stroke-width="10" stroke-linecap="round">
+    <path d="M700 390 C755 365 810 370 835 390"/>
+    <path d="M690 415 C755 392 810 400 840 418"/>
+    <path d="M700 440 C755 425 800 432 825 448"/>
+    <path d="M715 465 C760 455 790 462 810 478"/>
+  </g>
+  <g fill="#D28A54"><circle cx="850" cy="390" r="9"/><circle cx="855" cy="425" r="7"/><circle cx="830" cy="480" r="8"/></g>
+
+  <!-- Mitochondria -->
+  <g>
+    <ellipse cx="260" cy="425" rx="55" ry="28" transform="rotate(-25 260 425)" fill="#E7A66E" class="org"/>
+    <path d="M215 445 Q230 405 245 430 T275 405 T305 410" fill="none" stroke="#A85F43" stroke-width="4"/>
+    <ellipse cx="630" cy="570" rx="58" ry="30" transform="rotate(18 630 570)" fill="#E7A66E" class="org"/>
+    <path d="M580 560 Q600 590 615 560 T650 560 T680 575" fill="none" stroke="#A85F43" stroke-width="4"/>
+  </g>
+
+  <!-- Lysosome and vesicles -->
+  <circle cx="785" cy="275" r="25" fill="#E7C66F" class="org"/>
+  <circle cx="785" cy="275" r="10" fill="#C99B43"/>
+  <circle cx="735" cy="540" r="13" fill="#E7C66F" class="org"/>
+  <circle cx="300" cy="565" r="11" fill="#E7C66F" class="org"/>
+
+  <!-- Free ribosomes -->
+  <g fill="#365F78">
+    <circle cx="545" cy="245" r="5"/><circle cx="570" cy="255" r="5"/><circle cx="590" cy="235" r="5"/>
+    <circle cx="555" cy="520" r="5"/><circle cx="580" cy="505" r="5"/><circle cx="600" cy="525" r="5"/>
+    <circle cx="850" cy="520" r="5"/><circle cx="870" cy="540" r="5"/>
+  </g>
+
+  <!-- Labels and leaders -->
+  <path class="leader" d="M170 175 L220 175 L260 225"/>
+  <text x="55" y="168" class="label">Plasma membrane</text>
+
+  <path class="leader" d="M470 160 L470 270"/>
+  <text x="410" y="145" class="label">Nucleus</text>
+
+  <path class="leader" d="M535 430 L610 455"/>
+  <text x="615" y="462" class="label">Nucleolus</text>
+
+  <path class="leader" d="M180 315 L280 315 L330 292"/>
+  <text x="55" y="308" class="label">Rough ER</text>
+
+  <path class="leader" d="M770 205 L735 255"/>
+  <text x="775" y="198" class="label">Smooth ER</text>
+
+  <path class="leader" d="M890 355 L835 390"/>
+  <text x="895" y="350" class="label">Golgi apparatus</text>
+
+  <path class="leader" d="M130 475 L205 455"/>
+  <text x="55" y="500" class="label">Mitochondrion</text>
+
+  <path class="leader" d="M820 245 L800 265"/>
+  <text x="850" y="250" class="label">Lysosome</text>
+
+  <path class="leader" d="M880 585 L860 540"/>
+  <text x="885" y="600" class="label">Ribosomes</text>
+
+  <path class="leader" d="M520 665 L520 625"/>
+  <text x="430" y="695" class="label">Cytoplasm</text>
+</svg>
